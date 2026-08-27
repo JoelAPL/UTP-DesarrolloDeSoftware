@@ -1,18 +1,19 @@
-# ☕ Repositorio Java — UTP
+# 🎓 Desarrollo de Software — UTP
 
 ![Java](https://img.shields.io/badge/Java-17-007396?style=flat&logo=openjdk&logoColor=white)
-![VS Code](https://img.shields.io/badge/Editor-VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
+![VB.NET](https://img.shields.io/badge/VB.NET-.NET%206-512BD4?style=flat&logo=dotnet&logoColor=white)
 ![Status](https://img.shields.io/badge/estado-en%20progreso-brightgreen)
 
-Tareas, ejercicios y proyectos desarrollados en **Java** como parte de las
-asignaturas de la **Universidad Tecnológica de Panamá (UTP)**.
+Tareas, ejercicios y proyectos de las asignaturas de **Desarrollo de Software**
+de la **Universidad Tecnológica de Panamá (UTP)**.
 
 El repositorio está dividido por asignatura:
 
-| Curso | Carpeta | Enfoque |
-|-------|---------|---------|
-| Desarrollo de Software 2 | [`DesarrolloDeSoftware2/`](DesarrolloDeSoftware2) | Fundamentos de Java: sintaxis, estructuras de control, arrays, funciones y POO |
-| Desarrollo de Software 3 | [`DesarrolloDeSoftware3/`](DesarrolloDeSoftware3) | Interfaces gráficas (Swing), eventos, archivos y bases de datos |
+| Curso | Carpeta | Lenguaje | Enfoque |
+|-------|---------|----------|---------|
+| Desarrollo de Software 2 | [`DesarrolloDeSoftware2/`](DesarrolloDeSoftware2) | Java | Fundamentos: sintaxis, estructuras de control, arrays, funciones y POO |
+| Desarrollo de Software 3 | [`DesarrolloDeSoftware3/`](DesarrolloDeSoftware3) | Java | Interfaces gráficas (Swing), eventos, archivos y bases de datos |
+| Desarrollo de Software 4 | [`DesarrolloDeSoftware4/`](DesarrolloDeSoftware4) | VB.NET / C# | Windows Forms sobre .NET 6 (Visual Studio) |
 
 ---
 
@@ -58,15 +59,32 @@ Ejercicios centrados en **interfaces gráficas con Swing** y conceptos asociados
 
 ---
 
+## 💻 Desarrollo de Software 4
+
+Proyectos de **Windows Forms sobre .NET 6**, creados en Visual Studio:
+
+| Proyecto | Lenguaje | Descripción |
+|----------|----------|-------------|
+| `20260817_1gs221_prueba` | VB.NET | Primer proyecto de prueba con formularios |
+| `20260817_Calculadora` | VB.NET | Calculadora en Windows Forms |
+| `20280824_Calculadora` | C# | Calculadora en Windows Forms |
+| `209260824_Temperatura` | C# | Conversor de temperatura |
+| `Prueba` | — | Solución de pruebas |
+
+---
+
 ## 🛠️ Tecnologías
 
-- **Lenguaje:** Java 17
-- **Editor:** Visual Studio Code (extensión *Extension Pack for Java*)
-- **Interfaz gráfica:** Java Swing
+| Curso | Stack | Editor |
+|-------|-------|--------|
+| DS2 / DS3 | Java 17, Swing | Visual Studio Code (*Extension Pack for Java*) |
+| DS4 | VB.NET, Windows Forms, .NET 6 | Visual Studio 2022 |
 
 ---
 
 ## ▶️ Cómo ejecutar un ejercicio
+
+**Java (DS2 / DS3)**
 
 ```bash
 # Compilar
@@ -74,6 +92,13 @@ javac NombreArchivo.java
 
 # Ejecutar
 java NombreArchivo
+```
+
+**VB.NET (DS4)**
+
+```bash
+# Abrir el .sln en Visual Studio, o desde consola:
+dotnet run --project NombreProyecto.vbproj
 ```
 
 > Los archivos `.class` (compilados) no se versionan: se generan al compilar.

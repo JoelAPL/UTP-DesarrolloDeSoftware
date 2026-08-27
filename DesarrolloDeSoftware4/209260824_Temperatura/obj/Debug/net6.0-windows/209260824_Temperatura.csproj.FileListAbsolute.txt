@@ -1,0 +1,17 @@
+C:\Users\rchan\source\repos\209260824_Temperatura\bin\Debug\net6.0-windows\209260824_Temperatura.exe
+C:\Users\rchan\source\repos\209260824_Temperatura\bin\Debug\net6.0-windows\209260824_Temperatura.deps.json
+C:\Users\rchan\source\repos\209260824_Temperatura\bin\Debug\net6.0-windows\209260824_Temperatura.runtimeconfig.json
+C:\Users\rchan\source\repos\209260824_Temperatura\bin\Debug\net6.0-windows\209260824_Temperatura.dll
+C:\Users\rchan\source\repos\209260824_Temperatura\bin\Debug\net6.0-windows\209260824_Temperatura.pdb
+C:\Users\rchan\source\repos\209260824_Temperatura\obj\Debug\net6.0-windows\209260824_Temperatura.csproj.AssemblyReference.cache
+C:\Users\rchan\source\repos\209260824_Temperatura\obj\Debug\net6.0-windows\_209260824_Temperatura.Form1.resources
+C:\Users\rchan\source\repos\209260824_Temperatura\obj\Debug\net6.0-windows\209260824_Temperatura.csproj.GenerateResource.cache
+C:\Users\rchan\source\repos\209260824_Temperatura\obj\Debug\net6.0-windows\209260824_Temperatura.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rchan\source\repos\209260824_Temperatura\obj\Debug\net6.0-windows\209260824_Temperatura.AssemblyInfoInputs.cache
+C:\Users\rchan\source\repos\209260824_Temperatura\obj\Debug\net6.0-windows\209260824_Temperatura.AssemblyInfo.cs
+C:\Users\rchan\source\repos\209260824_Temperatura\obj\Debug\net6.0-windows\209260824_Temperatura.csproj.CoreCompileInputs.cache
+C:\Users\rchan\source\repos\209260824_Temperatura\obj\Debug\net6.0-windows\209260824_Temperatura.dll
+C:\Users\rchan\source\repos\209260824_Temperatura\obj\Debug\net6.0-windows\refint\209260824_Temperatura.dll
+C:\Users\rchan\source\repos\209260824_Temperatura\obj\Debug\net6.0-windows\209260824_Temperatura.pdb
+C:\Users\rchan\source\repos\209260824_Temperatura\obj\Debug\net6.0-windows\209260824_Temperatura.genruntimeconfig.cache
+C:\Users\rchan\source\repos\209260824_Temperatura\obj\Debug\net6.0-windows\ref\209260824_Temperatura.dll

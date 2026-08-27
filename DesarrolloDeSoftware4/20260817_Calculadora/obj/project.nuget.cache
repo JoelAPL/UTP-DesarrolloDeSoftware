@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "gp29BSy4FAs=",
+  "success": true,
+  "projectFilePath": "C:\\UTP\\JAVA\\DesarrolloDeSoftware4\\20260817_Calculadora\\20260817_Calculadora.vbproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\New User\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.36\\microsoft.windowsdesktop.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\New User\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.36\\microsoft.netcore.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\New User\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.36\\microsoft.aspnetcore.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\New User\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\6.0.36\\microsoft.netcore.app.host.win-x64.6.0.36.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,17 @@
+C:\Users\rchan\source\repos\20280824_Calculadora\bin\Debug\net6.0-windows\20280824_Calculadora.exe
+C:\Users\rchan\source\repos\20280824_Calculadora\bin\Debug\net6.0-windows\20280824_Calculadora.deps.json
+C:\Users\rchan\source\repos\20280824_Calculadora\bin\Debug\net6.0-windows\20280824_Calculadora.runtimeconfig.json
+C:\Users\rchan\source\repos\20280824_Calculadora\bin\Debug\net6.0-windows\20280824_Calculadora.dll
+C:\Users\rchan\source\repos\20280824_Calculadora\bin\Debug\net6.0-windows\20280824_Calculadora.pdb
+C:\Users\rchan\source\repos\20280824_Calculadora\obj\Debug\net6.0-windows\20280824_Calculadora.csproj.AssemblyReference.cache
+C:\Users\rchan\source\repos\20280824_Calculadora\obj\Debug\net6.0-windows\_20280824_Calculadora.Form1.resources
+C:\Users\rchan\source\repos\20280824_Calculadora\obj\Debug\net6.0-windows\20280824_Calculadora.csproj.GenerateResource.cache
+C:\Users\rchan\source\repos\20280824_Calculadora\obj\Debug\net6.0-windows\20280824_Calculadora.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rchan\source\repos\20280824_Calculadora\obj\Debug\net6.0-windows\20280824_Calculadora.AssemblyInfoInputs.cache
+C:\Users\rchan\source\repos\20280824_Calculadora\obj\Debug\net6.0-windows\20280824_Calculadora.AssemblyInfo.cs
+C:\Users\rchan\source\repos\20280824_Calculadora\obj\Debug\net6.0-windows\20280824_Calculadora.csproj.CoreCompileInputs.cache
+C:\Users\rchan\source\repos\20280824_Calculadora\obj\Debug\net6.0-windows\20280824_Calculadora.dll
+C:\Users\rchan\source\repos\20280824_Calculadora\obj\Debug\net6.0-windows\refint\20280824_Calculadora.dll
+C:\Users\rchan\source\repos\20280824_Calculadora\obj\Debug\net6.0-windows\20280824_Calculadora.pdb
+C:\Users\rchan\source\repos\20280824_Calculadora\obj\Debug\net6.0-windows\20280824_Calculadora.genruntimeconfig.cache
+C:\Users\rchan\source\repos\20280824_Calculadora\obj\Debug\net6.0-windows\ref\20280824_Calculadora.dll
