@@ -24,3 +24,8 @@ Thumbs.db
 *.wmv
 *.mp4
 *.avi
+
+# Artefactos de compilacion de Visual Studio (C# / VB.NET)
+bin/
+obj/
+.vs/
