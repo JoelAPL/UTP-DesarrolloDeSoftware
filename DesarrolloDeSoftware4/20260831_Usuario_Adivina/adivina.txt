@@ -1,0 +1,1 @@
+Diseñar un programa que escoja un número entre 1 y 100.  El usuario va a tratar de adivinar el número.  La computadora indicará muy alto, muy bajo o correcto.  Llevar la cantidad de intentos.
