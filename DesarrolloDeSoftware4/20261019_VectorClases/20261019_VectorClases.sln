@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.2.32630.192
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "20261019_VectorClases", "20261019_VectorClases.csproj", "{133C3529-A354-4C70-A3F6-EB0CA22545ED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{133C3529-A354-4C70-A3F6-EB0CA22545ED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{133C3529-A354-4C70-A3F6-EB0CA22545ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{133C3529-A354-4C70-A3F6-EB0CA22545ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{133C3529-A354-4C70-A3F6-EB0CA22545ED}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {90E0A440-0941-4E13-AE3B-97061057367A}
+	EndGlobalSection
+EndGlobal
